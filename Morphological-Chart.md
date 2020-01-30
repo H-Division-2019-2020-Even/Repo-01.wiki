@@ -1,4 +1,4 @@
-|||||
+|Function||||
 |--|--|--|--|
 |Storage|Bag|Plastic Container|Steel Container|
 |Indicator|Buzzer|led|
