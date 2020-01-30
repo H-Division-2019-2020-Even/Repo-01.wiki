@@ -6,3 +6,4 @@
 |Pressure Adjustment|Valve|Nozzel|
 |Dust Removal|Mesh|Filtering|
 |Mechanisms|Stepper Motor|D.C Motor|Servo Motor|
+|Mixing|Manually|Blades|Tumbling|
