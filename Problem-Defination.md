@@ -7,6 +7,6 @@
 |What should be the weight of the machine|Light|Function|
 |Do you expect machine work for all type of pesticide |Yes|Objective|
 |Which type of soil you have|Black & Rd soil|Constaint|
-|What should be the capacity of the pesticide container|2kg|Constraint|
+|What should be the capacity of the pesticide container|2 liters|Constraint|
 |Do you expect the machine to work on solar panel|yes|Function|
 
