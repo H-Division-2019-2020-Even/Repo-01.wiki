@@ -12,3 +12,7 @@
 |Should the machine be user friendly|Yes|Objective|
 |Should the machine be portable|Yes|Objective|
 
+1.1:-Basic survey and requirement 
+|observation from survey|requirement|
+|--|--|
+|Weight of machine
