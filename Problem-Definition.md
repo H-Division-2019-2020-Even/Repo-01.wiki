@@ -7,7 +7,7 @@ Need Statement: A plantsman want a machine pesticide sprayer for his garden. 1.1
 |What should be the weight of the machine|Light|Function|
 |Do you expect machine work for all type of pesticide |Yes|Objective|
 |Which type of soil you have|Black & Rd soil|Constraint|
-|What should be the capacity of the pesticide container|2 liters|Constraint|
+|What should be the capacity of the pesticide container|500ml|Constraint|
 |Do you expect the machine to work on solar panel|yes|Function|
 |Should the machine be user friendly|Yes|Objective|
 |Should the machine be portable|Yes|Objective|
