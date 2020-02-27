@@ -1,6 +1,7 @@
 Function Specifications
 
 |Function|Specifications|
+|--|--|
 |DC Motor|Movement in my direction|
 |DC Motor|Pumping the pesticide to the nozzle|
 |Switch Mixing|Every 3 minutes|
