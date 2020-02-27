@@ -11,3 +11,22 @@ Function Specifications
 |Spray|4 cm radius to be covered|
 |Detect obstacle|Within range of 5cm|
 |Changing of path|Depends upon the controller|
+
+BILL OF MATERIALS
+|Sl No.|Part Name|Material|Specification|Quantity|
+|--|--|--|--|--|
+|1|Base|Acrylic sheet|Tough,high strength|2*1 ft|
+|2|Container|stainless steel|Light Weight|250 ml|
+|3|Blades|Steel Sheet|sharp|1|
+|4|Housing of micro controller|Acrylic Sheet|Tough,high strength|2*1 ft|
+|5|Micro controller|Arduino mega|AT2560|1|
+|6|Micro Driver|--|relay|2|
+|7|IR Sensor|--|--|1|
+|8|Small Screw|--|--|10|
+|9|screw|--|3 inch|10|
+|10|Rods|metal/plastic|7 cm|5|
+|11|pipes|plastic|2 meters|1|
+|12|nozzle|--|--|2|
+|13|Wheels|--|--|4|
+|14|Dc motor|--|--|5|
+
