@@ -30,3 +30,4 @@ BILL OF MATERIALS
 |13|Wheels|--|--|4|
 |14|Dc motor|--|--|5|
 
+![CIRCUIT DIAGRAM](C:\Users\Hp\Desktop\pic_g762ytLenJ.PNG)
