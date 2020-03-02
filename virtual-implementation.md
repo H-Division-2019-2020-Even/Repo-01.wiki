@@ -31,3 +31,6 @@ BILL OF MATERIALS
 |14|Dc motor|--|--|5|
 
 ![CIRCUIT DIAGRAM](C:\Users\Hp\Desktop\pic_g762ytLenJ.PNG)
+
+
+![FLOW CHART](C:\Users\Hp\Desktop\TEAM 1-page0001.jpg)
