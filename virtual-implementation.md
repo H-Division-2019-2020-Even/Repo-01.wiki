@@ -37,7 +37,7 @@ BILL OF MATERIALS
 
 
 
-Motor sizing
+MOTOR SIZING
 
 |Sl.no|RMP of motor|quantity|Funtion|
 |--|--|--|--|
@@ -45,4 +45,6 @@ Motor sizing
 |2.|60 rpm|2|movement|
 |3.|60 rpm|1|lifting the nozzle|
 
+BATTERY SIZING
+We will use the battery of 12 mAh rating.
 
