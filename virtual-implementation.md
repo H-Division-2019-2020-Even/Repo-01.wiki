@@ -34,3 +34,15 @@ BILL OF MATERIALS
 
 
 ![FLOW CHART](C:\Users\Hp\Desktop\TEAM 1-page0001.jpg)
+
+
+
+Motor sizing
+
+|Sl.no|RMP of motor|quantity|Funtion|
+|--|--|--|--|--|
+|1.|30 rpm|1|mixing the pesticide|
+|2.|60 rpm|2|movement|
+|3.|60 rpm|1|lifting the nozzle|
+
+
