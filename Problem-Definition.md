@@ -1,4 +1,6 @@
-Need Statement: A plantsman want a machine pesticide sprayer for his garden. 1.1|Questions|Answer|Objective/Function/Constraint|
+Need Statement: A plantsman want a machine pesticide sprayer for his garden.
+ 1.1
+|Questions|Answer|Objective/Function/Constraint|
 |--|--|--|
 |Should the machine be fully automatic|Yes|Function|
 |What should be the size of machine|Should be <= 2*2 feet|Constraint|
