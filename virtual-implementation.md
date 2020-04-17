@@ -34,6 +34,9 @@ https://github.com/H-Division-2019-2020-Even/Repo-01/commit/2d06d1db741ce07c8a82
 
 https://github.com/H-Division-2019-2020-Even/Repo-01/commit/2d06d1db741ce07c8a82cf1fe59fe486b1c2624b
 
+https://github.com/H-Division-2019-2020-Even/Repo-01/commit/2d06d1db741ce07c8a82cf1fe59fe486b1c2624b
+
+
 
 
 MOTOR SIZING
