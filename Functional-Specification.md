@@ -6,7 +6,7 @@ https://github.com/H-Division-2019-2020-Even/Repo-01/commit/f687103322e86556cb21
 |Function||||
 |--|--|--|--|
 |Storage|Bag|Plastic Container|Steel Container|
-|Indicator|Buzzer|led|
+|Indicator|Buzzer|LED|
 |Automation|Remote control|Sensor Control|
 |Pressure Adjustment|Valve|Nozzel|
 |Dust Removal|Mesh|Filtering|
