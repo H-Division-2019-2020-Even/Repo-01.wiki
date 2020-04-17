@@ -30,14 +30,15 @@ BILL OF MATERIALS
 |13|Wheels|--|--|4|
 |14|Dc motor|--|--|5|
 
+FLOW CHART
 https://github.com/H-Division-2019-2020-Even/Repo-01/commit/2d06d1db741ce07c8a82cf1fe59fe486b1c2624b#diff-96ce3a551831d96d92f44694cf2136a6
 
+CIRCUIT DIAGRAM
 https://github.com/H-Division-2019-2020-Even/Repo-01/commit/2d06d1db741ce07c8a82cf1fe59fe486b1c2624b
 
 https://github.com/H-Division-2019-2020-Even/Repo-01/commit/2d06d1db741ce07c8a82cf1fe59fe486b1c2624b
 
-
-
+3D MODEL
 https://github.com/H-Division-2019-2020-Even/Repo-01/blob/master/Autodesk%20Inventor%20Professional%202019%2016-04-2020%2021_02_55.png
 
 
