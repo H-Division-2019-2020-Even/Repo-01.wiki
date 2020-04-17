@@ -28,6 +28,6 @@ INTERFACE PERFORMANCE SPECIFICATION
 |--|--|--|
 |material interaction|-|-|
 |data interaction|movement of wheels data(digital)|-|
-|spatial interaction|degree of freedom:2(1 for rotating and 1 for mixing ) ||subsystems are connected with no degree of freedom|-|
+|spatial interaction|degree of freedom:2(1 for rotating and 1 for mixing ) and subsystems are connected with no degree of freedom|-|
  
 
