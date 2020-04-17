@@ -1,10 +1,10 @@
 INTERFACE PERFORMANCE SPECIFICATION
 
-|Base|mixing||
+|Movement unit| Indication unit|Spraying unit|
 |--|--|--|
-||||
-||||
-||||
+|material interaction|||
+|data interaction|||
+|spatial interaction|||
 
 
 
