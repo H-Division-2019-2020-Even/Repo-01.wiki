@@ -49,12 +49,13 @@ https://github.com/H-Division-2019-2020-Even/Repo-01/blob/master/Autodesk%20Inve
 
 
 MOTOR SIZING
-
+Vertical Load=F=W=14N=1.5kg
+Load On Wheel=1.5*5/2*2=1.875Kg-cm
+RPM Of Motor=60 RPM
 |Sl.no|RMP of motor|quantity|Funtion|
 |--|--|--|--|
 |1.|30 rpm|1|mixing the pesticide|
 |2.|60 rpm|2|movement|
-|3.|60 rpm|1|lifting the nozzle|
 
 BATTERY SIZING:-
 We will use the battery of 12 mAh rating.
