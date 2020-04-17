@@ -30,7 +30,8 @@ BILL OF MATERIALS
 |13|Wheels|--|--|4|
 |14|Dc motor|--|--|5|
 
-![CIRCUIT DIAGRAM](C:\Users\Hp\Desktop\pic_g762ytLenJ.PNG)
+https://github.com/H-Division-2019-2020-Even/Repo-01/commit/2d06d1db741ce07c8a82cf1fe59fe486b1c2624b#diff-96ce3a551831d96d92f44694cf2136a6
+
 
 
 ![FLOW CHART](C:\Users\Hp\Desktop\TEAM 1-page0001.jpg)
