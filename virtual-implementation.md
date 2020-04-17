@@ -58,5 +58,4 @@ RPM Of Motor=60 RPM
 |2.|60 rpm|2|movement|
 
 BATTERY SIZING:-
-We will use the battery of 12 mAh rating.
-
+P=(2*3.142*N*T)/60=11.7285v
