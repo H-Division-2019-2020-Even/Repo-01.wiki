@@ -1,4 +1,24 @@
 INTERFACE PERFORMANCE SPECIFICATION
-|SUB SYSTEM 1|SUB SYSTEM 2|SUB SYSTEM 3|
+
+||||
 |--|--|--|
-|||
+||||
+||||
+||||
+
+
+
+
+||||
+|--|--|--|
+||||
+||||
+||||
+
+
+
+||||
+|--|--|--|
+||||
+||||
+||||
