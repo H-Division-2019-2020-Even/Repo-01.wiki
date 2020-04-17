@@ -1,24 +1,34 @@
 INTERFACE PERFORMANCE SPECIFICATION
 
-|Movement unit| Indication unit|Spraying unit|
+|Base unit| Indication unit|Spraying unit|
 |--|--|--|
-|material interaction|||
-|data interaction|||
-|spatial interaction|||
+|material interaction|-|-|
+|data interaction|yes|-|
+|spatial interaction|yes|-|
 
 
 
 
-||||
+|Indication unit|Base unit|Spraying unit|
 |--|--|--|
-||||
-||||
-||||
+|material interaction |yes|yes|
+|data interaction|yes|yes|
+|sapatial interaction|yes|-|
 
 
 
-||||
+|Spraying unit|Indication unit|Base unit|
 |--|--|--|
-||||
-||||
-||||
+|material interaction|yes|-|
+|data interaction |yes|-|
+|spatial interaction|-|-|
+
+
+|Base|Indication unit|Spraying unit| 
+|--|--|--|
+|material interaction|-|-|
+|data interaction|movement of wheels data(digital)|-|
+|spatial interaction|degree of freedom:2(1 for rotating and 1 for mixing ) 
+ subsystems are connected with no degree of freedom|-|
+ 
+
